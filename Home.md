@@ -18,4 +18,4 @@
 |----|-------|
 |ADDRESS|DANDELI|
 |HOBBIES|DRAWING|
-![](https://drive.google.com/file/d/1kCfi7QOOBRPn5bpP8ZD5IOepHpGbChsv/view?usp=sharing)
+(https://drive.google.com/file/d/1kCfi7QOOBRPn5bpP8ZD5IOepHpGbChsv/view?usp=sharing)
