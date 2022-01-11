@@ -10,4 +10,13 @@
 |HOBBIES|DRAWING,SINGING, YOGA PRACTICE |
 
 |NAME|SOUBHAGYA|
-|ADDRESS|
+|----|---------|
+|ADDRESS|DHARWAD|
+|HOBBIES|DRAWING|
+
+|NAKE|VIDHISH|
+|----|-------|
+|ADDRESS|DANDELI|
+|HOBBIES|DRAWING|
+
+![](https://mail.google.com/mail/u/0?ui=2&ik=896ab3368f&attid=0.1&permmsgid=msg-a:r7439704834097332854&th=17e46c5df6928aa2&view=att&disp=safe&realattid=17e46c5924a97b1dc181)
